@@ -1,5 +1,6 @@
 {
-  "name": "astro-paper-v6",
+  "name": "rhysdawn-blog",
+  "packageManager": "pnpm@11.29.1",
   "type": "module",
   "version": "7.2.1",
   "engines": {
